@@ -195,7 +195,7 @@ func lookup(username string) (*account, error) {
 // connection's sshd reads the directory fresh and the running ones, this
 // install's included, keep their session.
 func disablePasswordSSH() error {
-	if err := os.MkdirAll(sshdConfDir, sshdDirMode); err != nil {
+	if err := os.MkdirAll(sshdConfDir, sshdDirMode); err != nil { // #nosec G301 -- the mode macOS ships it with
 		return fmt.Errorf("%w: %s: %w", ErrConfigure, sshdConfDir, err)
 	}
 
