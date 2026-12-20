@@ -1,0 +1,10 @@
+description: "macOS virtual machines inside a project: install, clone and boot a macOS guest on Apple silicon, headless or with a window, with shared folders and no daemon on the host"
+topics:
+  - apple-silicon
+  - cli
+  - go
+  - golang
+  - macos
+  - virtual-machine
+  - virtualization
+  - virtualization-framework
